@@ -2,7 +2,7 @@
 
 I'm Di Zhen. Born and raised in China, Harvard grad, now in NYC finance.
 
-- 🎯 Mission: Serving and uplifting people in every project and role.
+- 🎯 Mission: To anchor every action, project, and role in a deep commitment to serving and uplifting people.
 - 🔭 Work: Data & AI.
 - 🌱 Interests: Philosophy, psychology, and behavioral science.
 - 📚 Hobbies: Lifelong learner; reading and writing; hip-hop freestyle & house club dance.
